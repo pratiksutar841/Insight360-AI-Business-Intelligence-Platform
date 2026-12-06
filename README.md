@@ -1,248 +1,161 @@
-# 🚀 DecisionAI – AI-Powered Business Intelligence Platform
+<div align="center">
 
-<p align="center">
+# 📊 Insight360 AI
+### *Next-Generation Hybrid Business & Decision Intelligence Platform*
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python)
-![Streamlit](https://img.shields.io/badge/Streamlit-App-red?style=for-the-badge&logo=streamlit)
-![Google Gemini](https://img.shields.io/badge/Google-Gemini%203.5-blue?style=for-the-badge&logo=google)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analytics-black?style=for-the-badge&logo=pandas)
-![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Dashboards-3F4F75?style=for-the-badge&logo=plotly)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Clustering-F7931E?style=for-the-badge&logo=scikit-learn)
-![Statsmodels](https://img.shields.io/badge/Statsmodels-Forecasting-1f4e79?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+Turn raw CSV or Excel data into **verified KPIs**, **proactive anomaly alerts**, **statistical forecasts**, **K-Means customer segments**, **What-If simulations**, **voice & natural-language charts**, and **board-ready slide decks** — powered by deterministic Python analytics + **Google Gemini**.
 
+<p>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Streamlit-1.51%2B-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-3.5%20Flash%20Lite-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Plotly-Interactive%20BI-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-Clustering-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/Statsmodels-Forecasting-1F4E79?style=for-the-badge" alt="Statsmodels" />
+  <img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License" />
 </p>
 
----
+<p>
+  <a href="#-why-insight360-ai">Overview</a> •
+  <a href="#-core-capabilities">Capabilities</a> •
+  <a href="#-hybrid-architecture">Architecture</a> •
+  <a href="#-product-showcase">Screenshots</a> •
+  <a href="#-quick-start">Quick Start</a> •
+  <a href="#-project-structure">Structure</a>
+</p>
 
-# 🌐 Live Demo
-
-### 🚀 Try DecisionAI
-
-https://ai-data-analyst-assistant-dihdjusjw4ciry6rcv5bhf.streamlit.app/
-
----
-
-# 📖 Overview
-
-DecisionAI is an **AI-powered Business Intelligence & Decision Analytics Platform** built with **Streamlit** and **Google Gemini** (`gemini-3.5-flash-lite`). It transforms raw CSV or Excel business datasets into cleaned data, verified KPIs, interactive dashboards, statistical forecasts, customer segments, scenario simulations, and board-ready reports.
-
-Unlike LLM-only chatbots that hallucinate numbers, DecisionAI uses a **hybrid deterministic + Generative AI architecture**: all data cleaning, KPI calculations, anomaly detection, clustering, and forecasting are computed deterministically with Pandas, NumPy, Statsmodels, and Scikit-Learn before passing verified metrics to Google Gemini for reasoning and storytelling.
-
-Upload any business dataset (or load one of the built-in sample datasets) and DecisionAI will automatically:
-
-- Clean, validate, and score data quality
-- Auto-detect the business domain (Retail, HR, Finance, Banking, Healthcare, Education, E-commerce, Fashion, Entertainment)
-- Surface statistical anomalies, outliers, and concentration risks
-- Build interactive Plotly dashboards and domain-specific KPIs
-- Forecast future trends with 95% confidence bounds
-- Simulate "What-If" business decisions with interactive sliders
-- Segment records via K-Means clustering and filter data in plain English
-- Answer text or **voice** questions and generate live charts in chat
-- Export CSV, Excel workbooks, JSON KPIs, HTML Executive Briefs, and interactive Presentation Slide Decks
+</div>
 
 ---
 
-# 🏗️ Architecture
+## 🌟 Why Insight360 AI?
 
-DecisionAI follows a **hybrid AI architecture** that separates deterministic computation from LLM reasoning:
+Most AI data tools let an LLM guess numbers from raw rows — leading to **metric hallucinations**.  
+**Insight360 AI** pairs a **deterministic analytics engine** (`Pandas`, `NumPy`, `Statsmodels`, `Scikit-Learn`) with **Google Gemini** so every KPI, outlier, cluster, and forecast is **mathematically computed first**, and AI is used strictly for **reasoning, voice interaction, visualization planning, and executive storytelling**.
 
+| Traditional BI Dashboards | LLM-Only Chatbots | **Insight360 AI (Hybrid Engine)** |
+| :--- | :--- | :--- |
+| Static charts you must inspect manually | Hallucinates KPIs & totals | ✅ **100% deterministic KPIs** verified before AI reasoning |
+| No natural-language interaction | Breaks on complex filtering | ✅ **Text, Voice & NL-to-Chart** validated safely against columns |
+| Backward-looking only | No statistical forecasting | ✅ **Holt-Winters Forecasting**, **What-If Simulator** & **Anomaly Radar** |
+| Hard to share outside tool | Plain-text output only | ✅ **HTML Executive Briefs**, **Excel Workbooks** & **5-Slide Decks** |
+
+---
+
+## ✨ Core Capabilities
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚨 Proactive Anomaly & Outlier Radar</h3>
+      <ul>
+        <li>Scans time-series spikes/drops, IQR numeric outliers, and category concentration risks (≥ 60%).</li>
+        <li>Ignores ID/code columns automatically to prevent false alarms.</li>
+        <li>One-click <strong>🤖 Explain Why</strong> root-cause analysis via Gemini.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔮 AI Forecasting & Trend Predictor</h3>
+      <ul>
+        <li>Auto-detects date columns and non-ID numeric metrics.</li>
+        <li>Fits <strong>Holt-Winters Seasonal</strong>, <strong>Holt Linear</strong>, or trend models across Monthly/Weekly/Daily frequencies.</li>
+        <li>Plots 3–12 period projections with <strong>95% confidence bounds</strong> + AI commentary.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎯 "What-If" Decision Simulator</h3>
+      <ul>
+        <li>Interactive sliders for <strong>Price, Volume, Operating Cost & Discounts</strong> (or dynamic numeric levers).</li>
+        <li>Real-time <strong>Baseline vs. Simulated</strong> KPI cards, deltas & grouped charts.</li>
+        <li><strong>🤖 Evaluate Scenario with AI</strong> checks feasibility and margin risk.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 Smart Segments & AI Filter</h3>
+      <ul>
+        <li><strong>K-Means Clustering</strong> ranks records into clear business tiers (<em>High-Value</em>, <em>Mid-Tier</em>, <em>At-Risk</em>) with CSV export & AI playbook.</li>
+        <li><strong>Plain-English Filter</strong> (e.g., <code>Profit &lt; 0</code>) with Gemini JSON parsing, offline regex fallback & zero <code>eval()</code>.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Voice + Natural-Language Chart Assistant</h3>
+      <ul>
+        <li><strong>💬 NL-to-Chart:</strong> Ask <em>"Plot top 10 categories by profit"</em> to render interactive Plotly charts + data tables right inside chat.</li>
+        <li><strong>🎙️ Ask by Voice:</strong> Record spoken questions directly via <code>st.audio_input()</code> using Gemini multimodal audio.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📤 Executive Export & Slide Deck</h3>
+      <ul>
+        <li>One-click <strong>CSV</strong>, <strong>Multi-Sheet Excel</strong> (Data, KPIs, Recommendations), and <strong>JSON KPI</strong> exports.</li>
+        <li><strong>🌐 Shareable HTML Executive Brief</strong> (print-to-PDF ready).</li>
+        <li><strong>📽️ Interactive 5-Slide HTML Deck</strong> with arrow-key navigation, fullscreen mode & live inline preview.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### Supported Business Domains (Auto-Detected)
+`🛒 Retail` · `👥 HR` · `💰 Finance` · `🏦 Banking` · `🏥 Healthcare` · `🎓 Education` · `🛍️ E-Commerce` · `👗 Fashion` · `🎬 Entertainment`
+
+---
+
+## 🏗️ Hybrid Architecture
+
+```mermaid
+flowchart TD
+    A["📂 CSV / Excel Upload or 10 Built-in Sample Datasets"] --> B["🧹 Automated Data Cleaning & Quality Scoring"]
+    B --> C["🧠 Domain Auto-Detection (9 Industries)"]
+    C --> D1["📈 Pandas KPI Engine"]
+    C --> D2["🚨 Anomaly & Outlier Radar"]
+    C --> D3["🔮 Statsmodels Forecasting"]
+    C --> D4["🧩 K-Means & What-If Simulator"]
+    D1 & D2 & D3 & D4 --> E["🛡️ Verified Context Builder"]
+    E --> F["✨ Google Gemini 3.5 Flash Lite + Offline Fallbacks"]
+    F --> G1["💬 Text, Voice & NL-to-Chart BI"]
+    F --> G2["📑 AI Reports & Root-Cause Analysis"]
+    F --> G3["📽️ HTML Briefs & 5-Slide Interactive Deck"]
 ```
-Dataset (CSV / Excel / Built-in Sample)
-    │
-    ▼
-Data Cleaning, Validation & Quality Scoring
-    │
-    ▼
-Domain Detection & Dataset Profiling (9 Business Domains)
-    │
-    ├──► Business KPI Engine (Pandas)
-    ├──► Anomaly & Outlier Radar (IQR / Period Shifts / Concentration)
-    ├──► Time-Series Forecasting Engine (Statsmodels Holt-Winters)
-    └──► K-Means Segmentation & What-If Simulator (Scikit-Learn / Pandas)
-    │
-    ▼
-Verified Metrics & Context Builder
-    │
-    ▼
-Google Gemini (gemini-3.5-flash-lite) + Offline Fallbacks
-    │
-    ├──► Conversational BI (Text + Voice + NL-to-Chart)
-    ├──► AI Root-Cause & Scenario Evaluations
-    ├──► Executive Reports
-    └──► HTML Briefs & 5-Slide Interactive Presentations
-```
-
-### Why this architecture?
-
-- ✅ Prevents incorrect KPI calculations and numeric hallucinations
-- ✅ Keeps core analytics, dashboards, simulator, and offline charts functional even without an API key
-- ✅ Protects against unsafe code execution by validating all LLM chart/filter outputs against `df.columns`
-- ✅ Produces explainable, audit-ready insights and exports
 
 ---
 
-# ✨ Features
+## 📸 Product Showcase
 
-## 📂 Smart Dataset Upload & Built-In Sample Datasets
+| 1. Dataset Upload & Landing Screen | 2. AI Executive Summary & Performance |
+| :---: | :---: |
+| ![Landing Screen](screenshots/Page-1.png) | ![AI Executive Summary](screenshots/Page-2.png) |
+| **Clean 1st-page upload UI + collapsed Sample Datasets & live Gemini status** | **Instant executive headline, performance highlights, opportunities & quality checks** |
 
-- **CSV & Excel Support** (`.csv`, `.xlsx`, `.xls`) with automatic encoding fallback (`utf-8`, `cp1252`, `latin1`)
-- **Built-in Sample Dataset Switcher** inside the sidebar (`⚡ Sample Datasets`) with 10 ready-to-explore datasets across Retail, HR, Finance, Banking, Healthcare, Education, E-commerce, and Entertainment
-- Searchable, column-selectable, paginated **Dataset Preview** with filtered CSV download
+| 3. Executive Overview & Domain Detection | 4. Interactive Business Dashboard |
+| :---: | :---: |
+| ![Executive Overview](screenshots/Page-3.png) | ![Business Dashboard](screenshots/Page-4.png) |
+| **Auto-detected domain confidence, KPI cards & Proactive Anomaly Radar** | **Interactive Plotly charts, correlation heatmaps & trend analysis** |
 
----
+| 5. What-If Decision Simulator | 6. Smart Segments & AI Filter |
+| :---: | :---: |
+| ![What-If Decision Simulator](screenshots/Page-5.png) | ![Smart Segments](screenshots/Page-6.png) |
+| **Real-time lever simulation with Baseline vs. Simulated impact & AI critique** | **K-Means clustering tiers, segment scatter plots & plain-English filtering** |
 
-## 🧹 Automated Data Cleaning & Quality Scoring
+<div align="center">
 
-DecisionAI automatically performs:
+#### 7. Cleaned Dataset Preview & Conversational AI Assistant (Text · Voice · NL Charts)
+<img src="screenshots/Page-7.png" alt="AI Assistant and Dataset Preview" width="88%" />
 
-- Missing value detection & reporting
-- Duplicate row detection & handling
-- Data type validation & column standardization
-- Dataset quality score (0–100%), completeness metrics, and status rating
-
----
-
-## 🧠 Executive Overview & Domain Detection
-
-Automatically generates:
-
-- Dataset summary (rows, columns, numeric/categorical/date breakdown, memory usage)
-- Domain classification with confidence score across **9 supported domains**
-- Domain-specific KPI cards (`kpis/`)
-- Recommended KPIs, recommended charts, and rule-based business insights
+</div>
 
 ---
 
-## 🚨 Proactive Anomaly & Outlier Radar *(New)*
+## 🚀 Quick Start
 
-Automatically scans datasets on the **Overview** page to surface what needs attention without manual hunting:
-
-- **Period-over-Period Shifts:** Flags sharp spikes or drops across time-series metrics
-- **Statistical Outliers:** Uses IQR bounds to identify unusual numeric values (ignoring ID/code columns)
-- **Concentration Risks:** Flags categories representing an outsized share (≥ 60%) of records
-- **One-Click "Explain Why":** Sends the flagged anomaly to Gemini for likely causes, business impact, and investigation steps
-
----
-
-## 📊 Interactive Business Dashboard
-
-Interactive Plotly visualizations in the **Dashboard** page include:
-
-- Sales Trend & Monthly Revenue
-- Sales by Region, Category & Customer Segment
-- Top Customers & Top Products
-- Quantity Sold & Profit Margin Analysis
-- Sales vs. Profit Scatter (with OLS trendline)
-- Customer Distribution, Correlation Heatmap & Missing Values Chart
-
----
-
-## 🔮 AI Forecasting & Trend Predictor *(New)*
-
-Dedicated **Forecasting** page powered by `statsmodels`:
-
-- Automatically detects date/time columns and non-ID numeric metrics
-- Supports **Monthly**, **Weekly**, and **Daily** resampling with `sum` or `mean` aggregation
-- Fits **Holt-Winters Seasonal**, **Holt Linear Trend**, or linear trend models depending on series length
-- Plots historical values, 3–12 period forecasts, and **95% confidence bands** on an interactive Plotly chart
-- Includes **🤖 Explain Forecast with AI** for executive trajectory & seasonality commentary
-
----
-
-## 🎯 "What-If" Decision Simulator *(New)*
-
-Dedicated **What-If Simulator** page for forward-looking scenario modeling:
-
-- Adjusts **Price / Ticket Size**, **Volume / Demand**, **Operating Cost**, and **Discount Rate** sliders (or top numeric levers for non-sales datasets)
-- Instantly displays **Baseline vs. Simulated** KPIs, deltas, percentage changes, and a grouped comparison bar chart
-- Includes **🤖 Evaluate Scenario with AI** to check feasibility, upside opportunities, and margin risks
-
----
-
-## 🧩 Smart Segments & Natural-Language Filter *(New)*
-
-Dedicated **Smart Segments** page combining ML clustering and plain-English querying:
-
-- **Auto-Segmentation (K-Means):** Standardizes selected numeric features (`StandardScaler` + `KMeans`), ranks clusters into clear business tiers (*High-Value*, *Core / Mid-Tier*, *Developing*, *At-Risk / Low*), visualizes segment share & scatter plots, downloads segmented CSVs, and generates an **AI Segment Action Plan**
-- **Natural-Language Filter:** Type plain-English rules (e.g., `Profit < 0` or `Region = West and Sales > 500`); uses Gemini JSON filter specs with an offline regex fallback and strict column/operator validation (no `eval`/`exec`)
-
----
-
-## 🤖 AI Business Assistant (Text, Voice & NL-to-Chart) *(Upgraded)*
-
-Interactive conversational assistant powered by **Google Gemini**:
-
-- **Business Q&A & Quick Actions:** Explain Dashboard, Growth Opportunities, Risk Analysis, CEO Report, Financial Analysis, Marketing Strategy
-- **💬 Natural-Language Chart Builder *(New)*:** Ask for charts in plain English (e.g., *"Show a bar chart of top 10 categories"* or *"Plot sales trend"*). Gemini returns a validated JSON chart spec (with an offline fallback parser) and renders live interactive Plotly charts + data tables directly inside the chat
-- **🎙️ Ask by Voice *(New)*:** Record spoken business or chart questions using Streamlit's `st.audio_input()` and transcribe via Gemini multimodal audio input directly into the assistant
-
----
-
-## 📑 AI Executive Report Generator
-
-Generates structured stakeholder reports covering:
-
-- Executive Summary & KPI Analysis
-- Key Findings, Opportunities, Challenges & Risks
-- Strategic Recommendations & Conclusion
-
----
-
-## 📤 Export Center *(Upgraded)*
-
-Download and share insights in multiple formats:
-
-- **CSV** cleaned dataset
-- **Multi-Sheet Excel Workbook** (`.xlsx` with Cleaned Data, KPIs, and Recommendations)
-- **JSON KPI Report**
-- **AI Executive Report** (`.txt`)
-- **🌐 Shareable HTML Executive Brief *(New)*:** Self-contained, print-ready HTML report containing KPI cards, executive summary, anomaly radar findings, and strategic recommendations
-- **📽️ One-Click Presentation Slide Deck *(New)*:** Interactive 5-slide HTML deck with keyboard arrow navigation, fullscreen mode, and inline preview directly inside the Export page
-
----
-
-# 🛠️ Technology Stack
-
-| Category | Technology |
-|----------|------------|
-| Language | Python 3.10+ |
-| Frontend | Streamlit |
-| AI / LLM & Voice | Google Gemini API (`google-genai`, `gemini-3.5-flash-lite`) |
-| Data Analysis | Pandas, NumPy |
-| Forecasting | Statsmodels (`ExponentialSmoothing`) |
-| Machine Learning | Scikit-Learn (`StandardScaler`, `KMeans`) |
-| Visualization | Plotly, Matplotlib, Seaborn |
-| Excel & Exports | OpenPyXL, XlsxWriter, HTML5/CSS3/JS |
-| Configuration | Python-dotenv |
-
----
-
-# 📸 Screenshots
-
-## Overview
-<img width="1920" height="899" alt="Screenshot (2272)" src="https://github.com/user-attachments/assets/b0314e1c-5780-45e4-8141-6be562ea9e68" />
-<img width="1866" height="895" alt="Screenshot (2273)" src="https://github.com/user-attachments/assets/44627a4f-c684-4f60-b65b-9265b9a1e738" />
-<img width="1894" height="894" alt="Screenshot (2274)" src="https://github.com/user-attachments/assets/43d97e03-b895-4131-b865-2a7d19b5d953" />
-
-## Dashboard
-<img width="1895" height="919" alt="Screenshot (2282)" src="https://github.com/user-attachments/assets/02a7cd28-3561-433c-9210-98d0dfb33a62" />
-<img width="1864" height="907" alt="Screenshot (2283)" src="https://github.com/user-attachments/assets/0438def1-cd67-423b-b310-32727bc6889e" />
-
-## AI Assistant
-<img width="1891" height="907" alt="Screenshot (2293)" src="https://github.com/user-attachments/assets/96e5bfed-c44e-43d1-ac92-3f202b823135" />
-
-## Export Center
-<img width="1874" height="905" alt="Screenshot (2299)" src="https://github.com/user-attachments/assets/34e28735-3820-4dd2-bd0d-e8da9d2b99e2" />
-
----
-
-# 🚀 Installation & Setup
-
-### 1. Navigate to the project folder
+### 1. Clone the repository
 
 ```bash
-cd DecisionAI-AI-Powered-Business-Intelligence-Platform-main
+git clone https://github.com/pratiksutar841/Insight360-AI-Business-Intelligence-Platform.git
+cd Insight360-AI-Business-Intelligence-Platform
 ```
 
 ### 2. Install dependencies
@@ -251,7 +164,7 @@ cd DecisionAI-AI-Powered-Business-Intelligence-Platform-main
 pip install -r requirements.txt
 ```
 
-### 3. Configure environment variables
+### 3. Configure Gemini API Key
 
 Create a `.env` file in the project root:
 
@@ -259,124 +172,97 @@ Create a `.env` file in the project root:
 GEMINI_API_KEY=YOUR_API_KEY
 ```
 
-> **Note:** Core analytics, dashboards, anomaly detection, What-If simulations, K-Means segmentation, offline NL charts, and exports also work without an API key. Adding `GEMINI_API_KEY` unlocks AI Assistant Q&A, voice transcription, AI executive summaries, anomaly root-cause explanations, and AI scenario/forecast critiques.
+> **Works Offline Too:** Data cleaning, KPIs, dashboards, What-If simulations, K-Means segmentation, anomaly detection, offline NL charts, and all exports run even without an API key. Adding `GEMINI_API_KEY` enables AI Assistant Q&A, voice transcription, AI reports, anomaly root-cause analysis, and AI scenario/forecast critiques.
 
-### 4. Run the application
+### 4. Launch the platform
 
 ```bash
 streamlit run app.py
 ```
 
-Then open **http://localhost:8501** in your browser.
+Open **http://localhost:8501** in your browser.
 
 ---
 
-# 📂 Project Structure
+## 🛠️ Tech Stack
 
-```
-DecisionAI-AI-Powered-Business-Intelligence-Platform-main
-│
-├── app.py
-├── requirements.txt
-├── .env
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend & App** | Python 3.10+, Streamlit (`st.audio_input`, `components.v1.html`) |
+| **Generative AI & Voice** | Google Gemini API (`google-genai`, `gemini-3.5-flash-lite`) |
+| **Analytics & ML** | Pandas, NumPy, Statsmodels (`ExponentialSmoothing`), Scikit-Learn (`StandardScaler`, `KMeans`) |
+| **Visualization** | Plotly Express & Graph Objects, Matplotlib, Seaborn |
+| **Exports & Config** | OpenPyXL, XlsxWriter, HTML5/CSS3/JS, Python-dotenv |
+
+---
+
+## 📂 Project Structure
+
+<details>
+<summary><b>Click to expand full project layout</b></summary>
+
+```text
+Insight360-AI-Business-Intelligence-Platform/
+├── app.py                        # Main Streamlit entry point & page router
+├── requirements.txt              # Python dependencies
+├── .env                          # Local API key configuration (gitignored)
 ├── README.md
 │
-├── components/
-│   ├── ai_assistant.py
-│   ├── dashboard.py
-│   ├── export_page.py
-│   ├── footer.py
-│   ├── forecasting.py
-│   ├── metrics.py
-│   ├── overview.py
-│   ├── reports.py
-│   ├── segmentation.py
-│   ├── sidebar.py
-│   ├── simulator.py
-│   └── theme.py
+├── components/                   # Modular Streamlit UI pages
+│   ├── ai_assistant.py           # Conversational BI + Voice + NL-to-Chart
+│   ├── dashboard.py              # Interactive Plotly dashboard suite
+│   ├── export_page.py            # CSV, Excel, JSON, HTML Brief & Slide Deck
+│   ├── footer.py                 # App footer
+│   ├── forecasting.py            # Time-series predictor UI
+│   ├── metrics.py                # KPI metric components
+│   ├── overview.py               # Executive overview + Proactive Anomaly Radar
+│   ├── reports.py                # AI Executive Report generator
+│   ├── segmentation.py           # K-Means Smart Segments + NL Filter
+│   ├── sidebar.py                # Uploader, sample datasets, AI status & nav
+│   ├── simulator.py              # What-If Decision Simulator UI
+│   └── theme.py                  # Custom styling loader
 │
-├── utils/
-│   ├── ai_context.py
-│   ├── analytics.py
-│   ├── anomaly_detector.py
-│   ├── business_recommendations.py
-│   ├── business_recommendations_v2.py
-│   ├── chart_assistant.py
-│   ├── charts.py
-│   ├── data_cleaning.py
-│   ├── data_utils.py
-│   ├── dataset_detector.py
-│   ├── domain_router.py
-│   ├── dynamic_recommendation.py
-│   ├── executive_summary.py
-│   ├── export.py
-│   ├── forecasting.py
-│   ├── gpt_engine.py
-│   ├── insight_utils.py
-│   ├── prompt_builder.py
-│   ├── segmentation.py
-│   └── viz_utils.py
+├── utils/                        # Deterministic engines & AI helpers
+│   ├── analytics.py              # Core KPI & summary engine
+│   ├── anomaly_detector.py       # IQR, spike & concentration radar
+│   ├── chart_assistant.py        # NL-to-Plotly spec builder + fallback
+│   ├── charts.py                 # Dashboard chart builders
+│   ├── data_cleaning.py          # Automated cleaning & quality scoring
+│   ├── dataset_detector.py       # 9-domain classifier
+│   ├── domain_router.py          # Domain KPI & recommendation router
+│   ├── dynamic_recommendation.py # Rule-based insights & chart suggestions
+│   ├── executive_summary.py      # Summary generator
+│   ├── export.py                 # CSV, Excel, JSON, HTML Brief & Slide Deck
+│   ├── forecasting.py            # Statsmodels Holt-Winters forecaster
+│   ├── gpt_engine.py             # Lazy Gemini client, text & voice engine
+│   ├── prompt_builder.py         # Grounded business prompt constructor
+│   └── segmentation.py           # K-Means clustering & safe NL filter
 │
-├── kpis/
-│   ├── banking_kpis.py
-│   ├── ecommerce_kpis.py
-│   ├── education_kpis.py
-│   ├── entertainment_kpis.py
-│   ├── fashion_kpis.py
-│   ├── finance_kpis.py
-│   ├── healthcare_kpis.py
-│   ├── hr_kpis.py
-│   └── retail_kpis.py
-│
-├── recommendations/
-│   └── ... (domain-specific recommendation modules)
-│
-├── datasets/
-│   └── ... (10 built-in sample CSV datasets)
-│
+├── kpis/                         # Domain-specific KPI calculators (9 industries)
+├── recommendations/              # Domain-specific strategy modules
+├── datasets/                     # 10 built-in sample CSV datasets
+├── screenshots/                  # Page-1.png ... Page-7.png
 └── styles/
     └── style.css
 ```
 
----
-
-# 📊 Workflow
-
-```
-Upload Dataset (or Load Built-in Sample)
-        │
-        ▼
-Automated Data Cleaning & Validation
-        │
-        ▼
-Domain Detection & Dataset Profiling
-        │
-        ▼
-Deterministic KPIs + Anomaly Radar
-        │
-        ├──► Interactive Dashboard
-        ├──► Time-Series Forecasting
-        ├──► What-If Decision Simulator
-        ├──► Smart Segments & AI Filter
-        └──► AI Assistant (Text + Voice + NL Charts)
-        │
-        ▼
-Export Center (CSV, Excel, JSON, HTML Brief, Interactive Slide Deck)
-```
+</details>
 
 ---
 
-# 📜 License
+## 👨‍💻 Author & Maintainer
 
-This project is licensed under the MIT License.
+<div align="center">
+
+### **Pratik Sutar**
+*AI & Data Science Developer*
+
+[![GitHub](https://img.shields.io/badge/GitHub-pratiksutar841-181717?style=for-the-badge&logo=github)](https://github.com/pratiksutar841)
+
+*Extended & upgraded with Proactive Anomaly Radar, AI Time-Series Forecasting, What-If Decision Simulator, K-Means Smart Segmentation, Plain-English Data Filtering, Voice-to-Insight, Natural-Language Chart Builder, Sample Dataset Switcher, HTML Executive Briefs, and Interactive 5-Slide Presentations.*
 
 ---
 
-# 👨‍💻 Author & Maintainer
+Licensed under the **MIT License** · Base platform credit: Pruthvi M
 
-## Pratik Sutar
-
-AI & Data Science Developer
-
-- Enhanced and extended DecisionAI with Proactive Anomaly Radar, AI Time-Series Forecasting, What-If Decision Simulator, K-Means Smart Segmentation & Natural-Language Filtering, Voice-to-Insight & NL-to-Chart in AI Assistant, Sample Dataset Switcher, Shareable HTML Executive Briefs, and Interactive Presentation Slide Decks.
-- Original base platform credit: Pruthvi M (MIT License).
+</div>
