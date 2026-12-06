@@ -16,6 +16,13 @@ Turn raw CSV or Excel data into **verified KPIs**, **proactive anomaly alerts**,
 </p>
 
 <p>
+  <a href="https://insight360-ai-business-intelligence-platformgit-bkwyufm4awrnq8.streamlit.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀%20Live%20Demo-Launch%20Insight360%20AI-00C853?style=for-the-badge" alt="Live Demo" />
+  </a>
+</p>
+
+<p>
+  <a href="https://insight360-ai-business-intelligence-platformgit-bkwyufm4awrnq8.streamlit.app/">Live App</a> •
   <a href="#-why-insight360-ai">Overview</a> •
   <a href="#-core-capabilities">Capabilities</a> •
   <a href="#-hybrid-architecture">Architecture</a> •
@@ -25,6 +32,13 @@ Turn raw CSV or Excel data into **verified KPIs**, **proactive anomaly alerts**,
 </p>
 
 </div>
+
+---
+
+## 🌐 Live Deployment
+
+> **Try Insight360 AI directly in your browser:**  
+> 👉 **https://insight360-ai-business-intelligence-platformgit-bkwyufm4awrnq8.streamlit.app/**
 
 ---
 
