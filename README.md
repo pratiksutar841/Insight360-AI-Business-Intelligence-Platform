@@ -263,6 +263,6 @@ Insight360-AI-Business-Intelligence-Platform/
 
 ---
 
-Licensed under the **MIT License** · Base platform credit: Pruthvi M
+Licensed under the **MIT License** 
 
 </div>
